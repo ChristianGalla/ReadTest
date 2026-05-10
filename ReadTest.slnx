@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ReadTest/ReadTest.vcxproj" Id="d9063a78-fb24-4b90-8889-753ebdb1511d" />
+</Solution>
